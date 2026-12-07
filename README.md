@@ -1,6 +1,6 @@
-![make.fun](https://make.fun/badge/best-soccer-game-20261207-1600.svg)
-![rank](https://make.fun/badge/best-soccer-game-20261207-1600/wahyunp26-source/soccer-game-20261207-entry/rank.svg)
-![reward](https://make.fun/badge/best-soccer-game-20261207-1600/wahyunp26-source/soccer-game-20261207-entry/reward.svg)
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/wahyunp26-source/soccer-game-20261207-entry/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/wahyunp26-source/soccer-game-20261207-entry/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
 
 # Night Strikers — Lumen Cup Soccer
 
@@ -10,7 +10,7 @@ pitch, marked areas, two goals with nets, a seeded crowd that jumps when the
 ball crosses the line, confetti, screen shake, charged shots that rise, and a
 full-time whistle with a result screen.
 
-Entry for the make.fun bounty: https://make.fun/bounty/best-soccer-game-20261207-1600
+Entry for the [make.fun bounty](https://make.fun/bounty/best-soccer-game-20261207-1600)
 
 ## How to play
 
